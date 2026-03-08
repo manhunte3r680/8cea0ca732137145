@@ -1,0 +1,470 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 720
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:26.85,0:01:28.53,Default,,0,0,0,,In our last episode:
+Dialogue: 0,0:01:28.61,0:01:32.57,Default,,0,0,0,,Bloom, Layla, Musa, Stella\Nand the Pixies
+Dialogue: 0,0:01:32.65,0:01:34.33,Default,,0,0,0,,went to Gardenia.
+Dialogue: 0,0:01:34.41,0:01:38.89,Default,,0,0,0,,They discovered that the Pixies\Nare invisible to normal people.
+Dialogue: 0,0:01:38.97,0:01:43.53,Default,,0,0,0,,Layla and Musa were cornered\Nby some strange men at a club,
+Dialogue: 0,0:01:43.61,0:01:47.09,Default,,0,0,0,,but Faragonda and Griselda\Ncame to their rescue.
+Dialogue: 0,0:01:55.25,0:01:58.33,Default,,0,0,0,,Sorry, hon! But our pixie pets\Nfound the fruit first!
+Dialogue: 0,0:01:58.41,0:02:01.41,Default,,0,0,0,,You haven't been paying attention\Nobviously because I saw them!
+Dialogue: 0,0:02:01.49,0:02:02.93,Default,,0,0,0,,They found the Botawa!
+Dialogue: 0,0:02:03.01,0:02:04.97,Default,,0,0,0,,Ha! Well, you either need glasses,
+Dialogue: 0,0:02:05.05,0:02:06.57,Default,,0,0,0,,or else you're not telling the\Ntruth!
+Dialogue: 0,0:02:06.65,0:02:08.25,Default,,0,0,0,,You're calling me a liar! Is that it?
+Dialogue: 0,0:02:08.33,0:02:10.97,Default,,0,0,0,,Listen! You're jealous of our\Npixie pets and we all know it.
+Dialogue: 0,0:02:11.05,0:02:13.37,Default,,0,0,0,,You lost, we won! Deal with it!
+Dialogue: 0,0:02:13.45,0:02:15.37,Default,,0,0,0,,THE GIRL FUMES
+Dialogue: 0,0:02:15.45,0:02:19.77,Default,,0,0,0,,MUSA HUMS A TUNE
+Dialogue: 0,0:02:22.33,0:02:24.57,Default,,0,0,0,,What were we arguing about?
+Dialogue: 0,0:02:24.65,0:02:27.29,Default,,0,0,0,,Go Musa! Go!\NGive us another song!
+Dialogue: 0,0:02:27.37,0:02:28.89,Default,,0,0,0,,Hah!
+Dialogue: 0,0:02:28.97,0:02:31.13,Default,,0,0,0,,THE SEAHORSE CHEWS AND SWALLOWS
+Dialogue: 0,0:02:36.29,0:02:37.97,Default,,0,0,0,,LOUD CHEWING
+Dialogue: 0,0:02:46.53,0:02:50.89,Default,,0,0,0,,My Lord, the five Ninja Hawks\Nsucceeded in kidnapping the girl.
+Dialogue: 0,0:02:50.97,0:02:53.09,Default,,0,0,0,,Hm! That was quick!
+Dialogue: 0,0:02:53.17,0:02:55.81,Default,,0,0,0,,I suppose that's how\Nthey've earned their nickname:
+Dialogue: 0,0:02:55.89,0:02:57.49,Default,,0,0,0,,"Ninja Hawks!"
+Dialogue: 0,0:02:57.57,0:03:00.29,Default,,0,0,0,,But sir, what if Sky\Ncomes to her rescue?
+Dialogue: 0,0:03:00.37,0:03:05.05,Default,,0,0,0,,Let our five new Ninja friends\Nguard her until the ransom is paid
+Dialogue: 0,0:03:05.13,0:03:07.17,Default,,0,0,0,,Yes, sir!
+Dialogue: 0,0:03:07.25,0:03:10.17,Default,,0,0,0,,I would very much like to see\NPrince Sky try to save her!
+Dialogue: 0,0:03:10.25,0:03:12.77,Default,,0,0,0,,Soon, all of Eraklyon\Nwill be mine!
+Dialogue: 0,0:03:12.85,0:03:14.69,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:03:16.29,0:03:17.89,Default,,0,0,0,,Hohh where a...huh aah!
+Dialogue: 0,0:03:17.97,0:03:21.29,Default,,0,0,0,,A dog! Somebody help!
+Dialogue: 0,0:03:23.09,0:03:24.53,Default,,0,0,0,,Hello! Who's there?
+Dialogue: 0,0:03:24.61,0:03:27.77,Default,,0,0,0,,Be still.\NPrince Sky can't reach you here.
+Dialogue: 0,0:03:31.05,0:03:33.65,Default,,0,0,0,,We are the elite Techno Ninja team.
+Dialogue: 0,0:03:33.73,0:03:35.61,Default,,0,0,0,,We've never known defeat.
+Dialogue: 0,0:03:37.61,0:03:39.89,Default,,0,0,0,,You must be working for Yoshinoya.
+Dialogue: 0,0:03:39.97,0:03:42.97,Default,,0,0,0,,No time to talk!\NWe have deeds to perform!
+Dialogue: 0,0:03:46.61,0:03:49.81,Default,,0,0,0,,Mm. I hate this!
+Dialogue: 0,0:03:49.89,0:03:52.09,Default,,0,0,0,,I hate this!
+Dialogue: 0,0:03:52.17,0:03:54.81,Default,,0,0,0,,SURPRISED GASPS
+Dialogue: 0,0:03:54.89,0:03:57.69,Default,,0,0,0,,Bloom's right, Professor.\NThis is a mess!
+Dialogue: 0,0:03:57.77,0:03:59.61,Default,,0,0,0,,A spell cast on that tiny cloud
+Dialogue: 0,0:03:59.69,0:04:02.09,Default,,0,0,0,,should barely make a puddle,\Nif it's done right!
+Dialogue: 0,0:04:02.17,0:04:03.61,Default,,0,0,0,,BLOOM GASPS
+Dialogue: 0,0:04:03.69,0:04:05.53,Default,,0,0,0,,There! Hey, you know...
+Dialogue: 0,0:04:05.61,0:04:08.29,Default,,0,0,0,,I think that shower\Nimproved your hairstyle.
+Dialogue: 0,0:04:08.37,0:04:10.21,Default,,0,0,0,,Argh! This charm's too hard.
+Dialogue: 0,0:04:10.29,0:04:11.53,Default,,0,0,0,,PALLADIUM CLEARS THROAT
+Dialogue: 0,0:04:11.61,0:04:14.45,Default,,0,0,0,,Now, I admit,\Nrain spells are rather challenging,
+Dialogue: 0,0:04:14.53,0:04:17.73,Default,,0,0,0,,but they're the first technical\Ncharms in the history of magic.
+Dialogue: 0,0:04:17.81,0:04:19.69,Default,,0,0,0,,- Do you know why?\N- Because of droughts.
+Dialogue: 0,0:04:19.77,0:04:21.97,Default,,0,0,0,,Exactly!\NHundreds of primitive cultures
+Dialogue: 0,0:04:22.05,0:04:24.73,Default,,0,0,0,,have developed their own form\Nof Rain magic.
+Dialogue: 0,0:04:24.81,0:04:26.61,Default,,0,0,0,,Simple variations on the same spell\Nhelped protect against floods,
+Dialogue: 0,0:04:26.69,0:04:29.77,Default,,0,0,0,,You girls! How can you be\Nso rude to your Professor?!
+Dialogue: 0,0:04:29.85,0:04:31.85,Default,,0,0,0,,droughts and other\Nextreme weather conditions.
+Dialogue: 0,0:04:31.93,0:04:34.97,Default,,0,0,0,,Oh, come on! Even with the new look,\Nhe's still Palladium.
+Dialogue: 0,0:04:35.05,0:04:36.73,Default,,0,0,0,,And he's used to it by now.
+Dialogue: 0,0:04:36.81,0:04:41.05,Default,,0,0,0,,Now, ...let's see you try to\Ncontrol the humidex factor...
+Dialogue: 0,0:04:42.73,0:04:45.45,Default,,0,0,0,,- Bye! See ya!\N- See you tomorrow!
+Dialogue: 0,0:04:54.21,0:04:55.69,Default,,0,0,0,,Come on, Amore! Let's go!
+Dialogue: 0,0:04:55.77,0:04:58.21,Default,,0,0,0,,There's got to be a sale somewhere.\NHahahaha!
+Dialogue: 0,0:04:58.29,0:04:59.85,Default,,0,0,0,,See you later, Stella!
+Dialogue: 0,0:05:04.01,0:05:05.77,Default,,0,0,0,,Hey, guys! I gotta get going too.
+Dialogue: 0,0:05:05.85,0:05:07.61,Default,,0,0,0,,I'll see you later, Tune, you\Ncoming?
+Dialogue: 0,0:05:07.69,0:05:09.29,Default,,0,0,0,,- Have a good day, everyone!\N- See ya!
+Dialogue: 0,0:05:09.37,0:05:11.01,Default,,0,0,0,,- Bye!\N- So, what's wrong, Bloom?
+Dialogue: 0,0:05:11.09,0:05:13.33,Default,,0,0,0,,- Is there trouble?\N- No, I was just thinking.
+Dialogue: 0,0:05:13.41,0:05:15.29,Default,,0,0,0,,You know,\NI'm supposed to be a Princess,
+Dialogue: 0,0:05:15.37,0:05:16.93,Default,,0,0,0,,but I'm really bad at it.
+Dialogue: 0,0:05:18.37,0:05:21.13,Default,,0,0,0,,Uh, is it because of\Nwhat Tune said during class...
+Dialogue: 0,0:05:21.21,0:05:24.17,Default,,0,0,0,,- Actually... it's because...\N- Hey, Bloom! How ya doing?
+Dialogue: 0,0:05:24.25,0:05:25.89,Default,,0,0,0,,That's right. I'd heard somewhere
+Dialogue: 0,0:05:25.97,0:05:27.81,Default,,0,0,0,,that you were going\Nto visit Sky's parents!
+Dialogue: 0,0:05:27.89,0:05:28.89,Default,,0,0,0,,Time to go?
+Dialogue: 0,0:05:28.97,0:05:30.93,Default,,0,0,0,,Well, actually,\Nsomething's come up.
+Dialogue: 0,0:05:31.01,0:05:32.05,Default,,0,0,0,,You sound worried.
+Dialogue: 0,0:05:32.13,0:05:34.09,Default,,0,0,0,,My parents said\Nthere was an emergency.
+Dialogue: 0,0:05:34.17,0:05:36.09,Default,,0,0,0,,So Brandon and I\Nare gonna go check it out.
+Dialogue: 0,0:05:36.17,0:05:37.53,Default,,0,0,0,,Sorry, maybe next time.
+Dialogue: 0,0:05:37.61,0:05:38.73,Default,,0,0,0,,Wait! If there's trouble,
+Dialogue: 0,0:05:38.81,0:05:41.17,Default,,0,0,0,,wouldn't it be nice to have\Na little fairy magic around.
+Dialogue: 0,0:05:41.25,0:05:44.13,Default,,0,0,0,,And there's this flower on Eraklyon\NI've been wanting for so long!
+Dialogue: 0,0:05:44.21,0:05:46.61,Default,,0,0,0,,Now listen, Eraklyon can be\Na pretty dangerous place.
+Dialogue: 0,0:05:46.69,0:05:48.01,Default,,0,0,0,,Oh, wonderful!
+Dialogue: 0,0:05:48.09,0:05:51.33,Default,,0,0,0,,Oh, come on, Sky! And I know\Nwe'll be able to help your parents.
+Dialogue: 0,0:05:51.41,0:05:53.61,Default,,0,0,0,,Alright, hop on!
+Dialogue: 0,0:05:53.69,0:05:55.21,Default,,0,0,0,,Mph! Eraklyon!
+Dialogue: 0,0:05:55.29,0:05:57.85,Default,,0,0,0,,The kingdom plagued by evil ninjas.
+Dialogue: 0,0:05:57.93,0:06:00.25,Default,,0,0,0,,I gotta see it for myself.
+Dialogue: 0,0:06:00.33,0:06:02.01,Default,,0,0,0,,Get over here!
+Dialogue: 0,0:06:03.01,0:06:04.73,Default,,0,0,0,,So, are you girls ready?
+Dialogue: 0,0:06:04.81,0:06:07.09,Default,,0,0,0,,- Ready!\N- I'm cool!
+Dialogue: 0,0:06:07.17,0:06:09.69,Default,,0,0,0,,I'll ride with you, as long as you\Nhave a helmet for me!
+Dialogue: 0,0:06:09.77,0:06:11.37,Default,,0,0,0,,BRANDON LAUGHS
+Dialogue: 0,0:06:17.93,0:06:19.61,Default,,0,0,0,,Is it true that Faragonda asked you
+Dialogue: 0,0:06:19.69,0:06:21.53,Default,,0,0,0,,to organize a concert\Nat Red Fountain?
+Dialogue: 0,0:06:21.61,0:06:23.53,Default,,0,0,0,,Yeah, but I don't know\Nabout the dancing.
+Dialogue: 0,0:06:23.61,0:06:25.21,Default,,0,0,0,,I can help you with that.
+Dialogue: 0,0:06:32.45,0:06:35.45,Default,,0,0,0,,Hey! That looks like the rain\Ndance stuff we did with Palladium.
+Dialogue: 0,0:06:35.53,0:06:37.09,Default,,0,0,0,,As a kid,\NI'd sneak out of the palace
+Dialogue: 0,0:06:37.17,0:06:39.09,Default,,0,0,0,,and go learn weather magic\Nfrom the farmers.
+Dialogue: 0,0:06:39.17,0:06:40.69,Default,,0,0,0,,Ouh! How primitive!
+Dialogue: 0,0:06:40.77,0:06:43.65,Default,,0,0,0,,I bet your parents were\Npretty happy about that, huh?!
+Dialogue: 0,0:06:43.73,0:06:44.81,Default,,0,0,0,,What do you think?
+Dialogue: 0,0:06:44.89,0:06:46.41,Default,,0,0,0,,ALL LAUGH
+Dialogue: 0,0:06:52.05,0:06:53.81,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:06:53.89,0:06:54.89,Default,,0,0,0,,Are we there yet?
+Dialogue: 0,0:06:54.97,0:06:56.61,Default,,0,0,0,,I'm getting sick of\Nthis spaceship...
+Dialogue: 0,0:06:56.69,0:06:59.05,Default,,0,0,0,,Would you rather\Nwe crossed the galaxy by train?
+Dialogue: 0,0:06:59.13,0:07:03.05,Default,,0,0,0,,Uh...captain. The radar indicates\Nthat Planet Eraklyon is just ahead.
+Dialogue: 0,0:07:03.13,0:07:04.57,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:04.65,0:07:06.25,Default,,0,0,0,,ZING LAUGHS
+Dialogue: 0,0:07:06.33,0:07:07.93,Default,,0,0,0,,Uh...oookay!
+Dialogue: 0,0:07:08.97,0:07:11.61,Default,,0,0,0,,Finally...Yeah!
+Dialogue: 0,0:07:11.69,0:07:13.49,Default,,0,0,0,,I have a bad feeling about this.
+Dialogue: 0,0:07:13.57,0:07:15.61,Default,,0,0,0,,Someone down here needs our help.
+Dialogue: 0,0:07:26.13,0:07:28.25,Default,,0,0,0,,Wow! It's beautiful!
+Dialogue: 0,0:07:28.33,0:07:31.33,Default,,0,0,0,,Yeah...when it's not overrun\Nwith Techno-Ninjas!
+Dialogue: 0,0:07:31.41,0:07:34.01,Default,,0,0,0,,- Techno whats?\N- Never mind.
+Dialogue: 0,0:07:34.09,0:07:37.17,Default,,0,0,0,,Let's just hope Father's news\Nhas nothing to do with them.
+Dialogue: 0,0:07:42.49,0:07:44.97,Default,,0,0,0,,What?! Diaspro's been kidnapped!
+Dialogue: 0,0:07:45.05,0:07:46.49,Default,,0,0,0,,It's true.
+Dialogue: 0,0:07:49.77,0:07:51.81,Default,,0,0,0,,And...this is Diaspro's brooch?
+Dialogue: 0,0:07:51.89,0:07:54.89,Default,,0,0,0,,Yes, it is. It was found at the spot\Nwhere she was last seen.
+Dialogue: 0,0:07:54.97,0:07:56.61,Default,,0,0,0,,Her parents are desperate.
+Dialogue: 0,0:07:56.69,0:07:59.81,Default,,0,0,0,,She was taken\Nby a group of Techno-Ninjas.
+Dialogue: 0,0:07:59.89,0:08:02.37,Default,,0,0,0,,Yoshinoya\Nis asking for a huge ransom.
+Dialogue: 0,0:08:02.45,0:08:03.89,Default,,0,0,0,,Hah. Thieves!
+Dialogue: 0,0:08:03.97,0:08:05.93,Default,,0,0,0,,Your majesty!\NThat'll bankrupt the Kingdom.
+Dialogue: 0,0:08:06.01,0:08:08.17,Default,,0,0,0,,- It's utterly unreasonable!\N- Our people will starve!
+Dialogue: 0,0:08:08.25,0:08:09.25,Default,,0,0,0,,But what can we do?
+Dialogue: 0,0:08:09.33,0:08:12.05,Default,,0,0,0,,Diaspro is a nice girl\Nand her father is very influential.
+Dialogue: 0,0:08:12.13,0:08:14.93,Default,,0,0,0,,Besides she is still the best\Ncandidate in the whole Kingdom
+Dialogue: 0,0:08:15.01,0:08:16.61,Default,,0,0,0,,to become your fiancée.
+Dialogue: 0,0:08:16.69,0:08:19.09,Default,,0,0,0,,Forget about my future.\NShe's an innocent in trouble.
+Dialogue: 0,0:08:19.17,0:08:21.49,Default,,0,0,0,,If I don't rescue her,\Nshe won't have any future at all.
+Dialogue: 0,0:08:21.57,0:08:23.57,Default,,0,0,0,,We'll all go! We'll do anything\Nwe can to help!
+Dialogue: 0,0:08:23.65,0:08:25.05,Default,,0,0,0,,- Young lady!\N- Huh?!
+Dialogue: 0,0:08:25.13,0:08:26.97,Default,,0,0,0,,You speak out of turn.
+Dialogue: 0,0:08:27.05,0:08:30.57,Default,,0,0,0,,Sky, I summoned you\Nto stand by me in court as Prince.
+Dialogue: 0,0:08:30.65,0:08:32.61,Default,,0,0,0,,We must appear strong\Nbefore the nobles.
+Dialogue: 0,0:08:32.69,0:08:36.01,Default,,0,0,0,,How can I worry about appearances\Nat a time like this?!
+Dialogue: 0,0:08:36.09,0:08:37.77,Default,,0,0,0,,It is your duty!
+Dialogue: 0,0:08:37.85,0:08:39.73,Default,,0,0,0,,Sky, um...
+Dialogue: 0,0:08:39.81,0:08:41.25,Default,,0,0,0,,BLOOM SIGHS
+Dialogue: 0,0:08:42.97,0:08:45.93,Default,,0,0,0,,Perhaps it's not such a bad idea\Nfor Sky to go.
+Dialogue: 0,0:08:46.01,0:08:48.69,Default,,0,0,0,,Certainly, that Bloom girl\Nis a poor match for him.
+Dialogue: 0,0:08:48.77,0:08:51.05,Default,,0,0,0,,Rescuing Diaspro\Nis quite the risky business.
+Dialogue: 0,0:08:51.13,0:08:53.89,Default,,0,0,0,,However, it may help change\Nhis mind about marrying her.
+Dialogue: 0,0:08:53.97,0:08:56.25,Default,,0,0,0,,Something good\Nmight come out of this, yet.
+Dialogue: 0,0:09:01.49,0:09:04.09,Default,,0,0,0,,- Is it true?\N- Yes. Prince Sky is coming.
+Dialogue: 0,0:09:04.17,0:09:07.05,Default,,0,0,0,,We must stop him and his friends\Nat any cost.
+Dialogue: 0,0:09:08.65,0:09:10.41,Default,,0,0,0,,Hey, Sky.
+Dialogue: 0,0:09:10.49,0:09:11.97,Default,,0,0,0,,So, what's the plan?
+Dialogue: 0,0:09:12.05,0:09:13.89,Default,,0,0,0,,First, let's all go to Diaspro's.
+Dialogue: 0,0:09:13.97,0:09:15.25,Default,,0,0,0,,- Where is Bloom?\N- I know!
+Dialogue: 0,0:09:15.33,0:09:17.65,Default,,0,0,0,,She and Flora went\Nlooking for magic flowers.
+Dialogue: 0,0:09:17.73,0:09:19.65,Default,,0,0,0,,Thanks, Zing!\NShe must've been really upset
+Dialogue: 0,0:09:19.73,0:09:21.01,Default,,0,0,0,,to leave the palace in such a hurry.
+Dialogue: 0,0:09:21.09,0:09:23.85,Default,,0,0,0,,You'll have a chance to talk to her\Nafter we get a little exercise
+Dialogue: 0,0:09:23.93,0:09:25.21,Default,,0,0,0,,with those forest ninjas!
+Dialogue: 0,0:09:25.29,0:09:26.65,Default,,0,0,0,,ZING STRAINS WITH EFFORT
+Dialogue: 0,0:09:26.73,0:09:28.77,Default,,0,0,0,,Looks like Zing's ready for action!
+Dialogue: 0,0:09:28.85,0:09:31.05,Default,,0,0,0,,Wow! I feel safer already(!)
+Dialogue: 0,0:09:32.37,0:09:34.41,Default,,0,0,0,,I can't believe it!\NI messed everything up!
+Dialogue: 0,0:09:34.49,0:09:36.61,Default,,0,0,0,,You just found out\Nyou were a Princess a year ago.
+Dialogue: 0,0:09:36.69,0:09:38.69,Default,,0,0,0,,- Give yourself a break.\N- I feel so out of place!
+Dialogue: 0,0:09:38.77,0:09:40.05,Default,,0,0,0,,Talk to Sky about it.
+Dialogue: 0,0:09:40.13,0:09:42.21,Default,,0,0,0,,Can't get a moment alone\Nwith him at the palace.
+Dialogue: 0,0:09:42.29,0:09:43.61,Default,,0,0,0,,There it is! Quick, Chatta!
+Dialogue: 0,0:09:43.69,0:09:45.45,Default,,0,0,0,,- What was that?\N- A Portas Aboral.
+Dialogue: 0,0:09:45.53,0:09:48.17,Default,,0,0,0,,- I need it for a project.\N- But it...Disappeared!
+Dialogue: 0,0:09:48.25,0:09:50.25,Default,,0,0,0,,Of course! It's a teleporting\Nflower.
+Dialogue: 0,0:09:50.33,0:09:52.49,Default,,0,0,0,,Well, why don't we use\Nthat location spell
+Dialogue: 0,0:09:52.57,0:09:54.05,Default,,0,0,0,,we learned in Avalon's class?
+Dialogue: 0,0:09:54.13,0:09:55.73,Default,,0,0,0,,Yes, but for that spell to work,
+Dialogue: 0,0:09:55.81,0:09:57.85,Default,,0,0,0,,we need something\Nbelonging to the target.
+Dialogue: 0,0:09:57.93,0:10:00.33,Default,,0,0,0,,But we don't have anything\Nof the flower's so...
+Dialogue: 0,0:10:00.41,0:10:01.81,Default,,0,0,0,,Wait! Is that it?
+Dialogue: 0,0:10:02.93,0:10:06.17,Default,,0,0,0,,- Got it! Oof! Ouchie!\N- There!
+Dialogue: 0,0:10:06.25,0:10:07.69,Default,,0,0,0,,- Aaah!\N- Bloom!
+Dialogue: 0,0:10:07.77,0:10:09.97,Default,,0,0,0,,- Aye aye aye!\N- This way!
+Dialogue: 0,0:10:10.05,0:10:11.69,Default,,0,0,0,,They'll never get it!
+Dialogue: 0,0:10:11.77,0:10:15.13,Default,,0,0,0,,- Oof! Missed...\N- Again.
+Dialogue: 0,0:10:15.21,0:10:16.89,Default,,0,0,0,,Ahh! We can't give up now!
+Dialogue: 0,0:10:16.97,0:10:19.69,Default,,0,0,0,,- Wait for me!\N- We'll get it yet!
+Dialogue: 0,0:10:23.25,0:10:24.41,Default,,0,0,0,,Excuse me, Professor.
+Dialogue: 0,0:10:24.49,0:10:27.53,Default,,0,0,0,,Mm? Hi Musa! You have a question\Nabout your homework?
+Dialogue: 0,0:10:27.61,0:10:29.13,Default,,0,0,0,,No, I just wanted to ask you:
+Dialogue: 0,0:10:29.21,0:10:30.97,Default,,0,0,0,,have you ever seen this before?
+Dialogue: 0,0:10:31.05,0:10:34.85,Default,,0,0,0,,It looks like a spying charm but it's\Nnot something you'd ever learn here.
+Dialogue: 0,0:10:34.93,0:10:37.93,Default,,0,0,0,,- What?\N- It's dark magic, Musa. Good night!
+Dialogue: 0,0:10:38.01,0:10:39.93,Default,,0,0,0,,What are the Trix up to...?
+Dialogue: 0,0:10:43.65,0:10:46.25,Default,,0,0,0,,You don't need to pretend\Nto have spider powers, Zing.
+Dialogue: 0,0:10:46.33,0:10:49.33,Default,,0,0,0,,You're the pixie of insects,\Nyou do have spider powers!
+Dialogue: 0,0:10:49.41,0:10:51.61,Default,,0,0,0,,- Right!\N- Anyway, you'd better take cover.
+Dialogue: 0,0:10:51.69,0:10:54.13,Default,,0,0,0,,Yep! We've got ninjas.
+Dialogue: 0,0:10:56.97,0:11:01.97,Default,,0,0,0,,THE NINJAS GRUNT
+Dialogue: 0,0:11:02.05,0:11:03.61,Default,,0,0,0,,Are you ready?
+Dialogue: 0,0:11:05.93,0:11:08.05,Default,,0,0,0,,ALL NINJAS: Yah!
+Dialogue: 0,0:11:10.57,0:11:15.53,Default,,0,0,0,,FIGHTING SOUNDS
+Dialogue: 0,0:11:18.29,0:11:21.61,Default,,0,0,0,,GRUNTING AND PUNCHING
+Dialogue: 0,0:11:22.81,0:11:27.01,Default,,0,0,0,,THE NINJA YELLS AS HE JUMPS
+Dialogue: 0,0:11:27.09,0:11:29.13,Default,,0,0,0,,Tell me, did you take Diaspro?
+Dialogue: 0,0:11:29.21,0:11:30.81,Default,,0,0,0,,Would that I did!
+Dialogue: 0,0:11:30.89,0:11:32.77,Default,,0,0,0,,- What?\N- "They" did it.
+Dialogue: 0,0:11:32.85,0:11:34.65,Default,,0,0,0,,Now, we are out of favour\Nwith the Lord.
+Dialogue: 0,0:11:34.73,0:11:35.93,Default,,0,0,0,,"They?" Who are "They."
+Dialogue: 0,0:11:36.01,0:11:37.89,Default,,0,0,0,,Weren't you Yoshinoya's best ninjas?
+Dialogue: 0,0:11:37.97,0:11:40.33,Default,,0,0,0,,The Lord has hired\Na special Science-Ninja team,
+Dialogue: 0,0:11:40.41,0:11:41.77,Default,,0,0,0,,the best in the dimension.
+Dialogue: 0,0:11:41.85,0:11:44.61,Default,,0,0,0,,All I know about them is\Nthey are called...P-force!
+Dialogue: 0,0:11:44.69,0:11:46.09,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:11:47.13,0:11:49.41,Default,,0,0,0,,Brandon, who is this Yoshinoya?
+Dialogue: 0,0:11:49.49,0:11:51.97,Default,,0,0,0,,A nasty guy who's been after Sky\Nsince we were kids.
+Dialogue: 0,0:11:52.05,0:11:53.85,Default,,0,0,0,,He's the reason\Nyou and Sky traded places?
+Dialogue: 0,0:11:53.93,0:11:55.65,Default,,0,0,0,,Bingo!\NYoshinoya wants the throne,
+Dialogue: 0,0:11:55.73,0:11:59.21,Default,,0,0,0,,so every chance he gets,\Nhe sends his ninjas after us.
+Dialogue: 0,0:11:59.29,0:12:01.45,Default,,0,0,0,,FLORA GASPS WITH FRIGHT
+Dialogue: 0,0:12:01.53,0:12:03.29,Default,,0,0,0,,- What's going on?\N- It's a warning.
+Dialogue: 0,0:12:03.37,0:12:05.89,Default,,0,0,0,,Someone thinks they're way too cool!
+Dialogue: 0,0:12:05.97,0:12:08.77,Default,,0,0,0,,Bloom, this feather belongs\Nto one of the Ninjas, right?
+Dialogue: 0,0:12:08.85,0:12:12.61,Default,,0,0,0,,Unusual weapon! It must be used by\Nsome dark, anti-hero type ninja...
+Dialogue: 0,0:12:12.69,0:12:14.45,Default,,0,0,0,,From that "special science squad"?
+Dialogue: 0,0:12:14.53,0:12:16.53,Default,,0,0,0,,We've got to get to Diaspro...now!
+Dialogue: 0,0:12:16.61,0:12:18.81,Default,,0,0,0,,There has to be a way\Nto find out where she is!
+Dialogue: 0,0:12:18.89,0:12:20.45,Default,,0,0,0,,That's Diaspro's pin.
+Dialogue: 0,0:12:20.53,0:12:22.37,Default,,0,0,0,,We could do the location spell.
+Dialogue: 0,0:12:22.45,0:12:25.01,Default,,0,0,0,,You know a spell that would\Nlead us to their hideout?
+Dialogue: 0,0:12:25.09,0:12:27.29,Default,,0,0,0,,It'll get us near it.\NIt's not too accurate.
+Dialogue: 0,0:12:27.37,0:12:28.73,Default,,0,0,0,,I've never done it with something
+Dialogue: 0,0:12:28.81,0:12:30.65,Default,,0,0,0,,that's been away\Nfrom its owner for so long,
+Dialogue: 0,0:12:30.73,0:12:32.77,Default,,0,0,0,,- but it's worth a try!\N- Alright, let's get to work.
+Dialogue: 0,0:12:32.85,0:12:36.25,Default,,0,0,0,,We need to set things up\Nfor the spell. Let's go save Diaspro.
+Dialogue: 0,0:12:38.69,0:12:40.93,Default,,0,0,0,,There we go! It's this way.
+Dialogue: 0,0:12:41.01,0:12:42.37,Default,,0,0,0,,We've only got 'til morning.
+Dialogue: 0,0:12:42.45,0:12:44.57,Default,,0,0,0,,- Diaspro should be safe until then.\N- Right!
+Dialogue: 0,0:12:44.65,0:12:47.05,Default,,0,0,0,,But what about after\Nmy father's paid the ransom?
+Dialogue: 0,0:12:49.05,0:12:51.41,Default,,0,0,0,,Lockette? Do you sense danger?
+Dialogue: 0,0:12:51.49,0:12:54.53,Default,,0,0,0,,- Where from?\N- Nn.... Everywhere!
+Dialogue: 0,0:12:54.61,0:12:56.13,Default,,0,0,0,,And Zing senses it too.
+Dialogue: 0,0:12:56.21,0:12:59.01,Default,,0,0,0,,What's out there is not human.\NIt's superhuman!
+Dialogue: 0,0:12:59.09,0:13:01.41,Default,,0,0,0,,Well, it's got to be a false alarm.
+Dialogue: 0,0:13:04.09,0:13:06.61,Default,,0,0,0,,There's nothing here.\NWe'd better keep moving.
+Dialogue: 0,0:13:07.89,0:13:09.45,Default,,0,0,0,,- Woah!\N- Zing!
+Dialogue: 0,0:13:09.53,0:13:11.89,Default,,0,0,0,,- Flora!\N- You're hurt!
+Dialogue: 0,0:13:11.97,0:13:13.61,Default,,0,0,0,,I ain't got time to hurt!
+Dialogue: 0,0:13:13.69,0:13:15.33,Default,,0,0,0,,It must've been a stray Ninja.
+Dialogue: 0,0:13:15.41,0:13:17.73,Default,,0,0,0,,Hopefully,\Nit's nothing to worry about.
+Dialogue: 0,0:13:19.29,0:13:20.37,Default,,0,0,0,,BRANDON SCREAMS
+Dialogue: 0,0:13:20.45,0:13:22.89,Default,,0,0,0,,THE PIXIES WAIL IN FEAR
+Dialogue: 0,0:13:22.97,0:13:24.33,Default,,0,0,0,,Ah!
+Dialogue: 0,0:13:24.41,0:13:25.81,Default,,0,0,0,,Flora, now!
+Dialogue: 0,0:13:25.89,0:13:27.93,Default,,0,0,0,,Sphere of fire!
+Dialogue: 0,0:13:29.89,0:13:31.69,Default,,0,0,0,,Root of all good!
+Dialogue: 0,0:13:31.77,0:13:33.29,Default,,0,0,0,,BRANDON PANTS
+Dialogue: 0,0:13:33.37,0:13:34.85,Default,,0,0,0,,Brandon!
+Dialogue: 0,0:13:34.93,0:13:36.33,Default,,0,0,0,,Your hand!
+Dialogue: 0,0:13:36.41,0:13:37.97,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:13:40.37,0:13:43.37,Default,,0,0,0,,Wow! Did you all see that?\NI can't wait to tell the others!
+Dialogue: 0,0:13:43.45,0:13:45.97,Default,,0,0,0,,First, it came from the right,\Nthen the left...
+Dialogue: 0,0:13:46.05,0:13:47.29,Default,,0,0,0,,They're here!
+Dialogue: 0,0:13:50.29,0:13:51.33,Default,,0,0,0,,Who are they?!
+Dialogue: 0,0:13:51.41,0:13:52.73,Default,,0,0,0,,THE NINJA LAUGHS
+Dialogue: 0,0:13:52.81,0:13:55.17,Default,,0,0,0,,Alright, you evil ninjas,\Nwe'll you a lesson,
+Dialogue: 0,0:13:55.25,0:13:57.05,Default,,0,0,0,,- in the name of...\N- Silence! How dare you!
+Dialogue: 0,0:13:57.13,0:14:00.09,Default,,0,0,0,,Wherever there is injustice,\Nwe are the ones who answer the call!
+Dialogue: 0,0:14:00.17,0:14:03.89,Default,,0,0,0,,Be afraid villains!\NWe are Ben, the justice-man!
+Dialogue: 0,0:14:03.97,0:14:05.57,Default,,0,0,0,,Bo!
+Dialogue: 0,0:14:05.65,0:14:07.45,Default,,0,0,0,,Mysterious anti-hero!
+Dialogue: 0,0:14:07.53,0:14:09.49,Default,,0,0,0,,Jimpy!
+Dialogue: 0,0:14:09.57,0:14:11.17,Default,,0,0,0,,The smartest kid ever!
+Dialogue: 0,0:14:11.25,0:14:14.25,Default,,0,0,0,,Junko, Princess of beauty.
+Dialogue: 0,0:14:14.33,0:14:16.21,Default,,0,0,0,,And Kyu, the mighty one!
+Dialogue: 0,0:14:16.29,0:14:18.77,Default,,0,0,0,,Junko! My components, please!
+Dialogue: 0,0:14:23.09,0:14:25.41,Default,,0,0,0,,And I'll be..the head!
+Dialogue: 0,0:14:27.41,0:14:31.17,Default,,0,0,0,,Togther, we are...\Nthe Science-Ninja team:
+Dialogue: 0,0:14:31.25,0:14:33.05,Default,,0,0,0,,ALL NINJAS: Patchaman!
+Dialogue: 0,0:14:34.57,0:14:35.89,Default,,0,0,0,,Cool!
+Dialogue: 0,0:14:37.05,0:14:38.45,Default,,0,0,0,,(CHANTS) Semper Onima.
+Dialogue: 0,0:14:38.53,0:14:40.49,Default,,0,0,0,,Carimas Pagone.
+Dialogue: 0,0:14:41.61,0:14:44.69,Default,,0,0,0,,Right! I was sure I saw one of those\Nsphere-thingies come up here.
+Dialogue: 0,0:14:44.77,0:14:47.37,Default,,0,0,0,,You know you've got a lot of guts\Ncoming up here alone.
+Dialogue: 0,0:14:47.45,0:14:49.89,Default,,0,0,0,,But thank you,\N'cause I was getting really bored.
+Dialogue: 0,0:14:49.97,0:14:52.81,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:14:52.89,0:14:55.69,Default,,0,0,0,,Hurricane Patchaman! Yah! Ah!
+Dialogue: 0,0:14:55.77,0:14:57.21,Default,,0,0,0,,FLORA GASPS
+Dialogue: 0,0:14:57.29,0:14:58.69,Default,,0,0,0,,Magic Winx!
+Dialogue: 0,0:14:58.77,0:15:01.69,Default,,0,0,0,,#WINX THEME
+Dialogue: 0,0:15:11.53,0:15:14.01,Default,,0,0,0,,- Bashing hammer!\N- Lipsticker!
+Dialogue: 0,0:15:14.09,0:15:17.09,Default,,0,0,0,,Flame shield! Ah! Uh oh!
+Dialogue: 0,0:15:17.17,0:15:18.93,Default,,0,0,0,,FLORA GASPS
+Dialogue: 0,0:15:19.01,0:15:20.57,Default,,0,0,0,,They mean business!
+Dialogue: 0,0:15:24.57,0:15:26.73,Default,,0,0,0,,Man, they're fast!
+Dialogue: 0,0:15:30.89,0:15:32.33,Default,,0,0,0,,Vine tie!
+Dialogue: 0,0:15:35.73,0:15:37.73,Default,,0,0,0,,No! Agh... Oh!
+Dialogue: 0,0:15:38.89,0:15:43.17,Default,,0,0,0,,Fiend! You'll never get\NPrincess Diaspro to marry you!
+Dialogue: 0,0:15:43.25,0:15:45.17,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:15:45.25,0:15:47.49,Default,,0,0,0,,Full power fire!
+Dialogue: 0,0:15:47.57,0:15:50.37,Default,,0,0,0,,Time to powder your nose!
+Dialogue: 0,0:15:50.45,0:15:51.57,Default,,0,0,0,,BLOOM GASPS
+Dialogue: 0,0:15:51.65,0:15:54.01,Default,,0,0,0,,What is she doing? Ah! Ooh...
+Dialogue: 0,0:15:54.09,0:15:57.53,Default,,0,0,0,,(COUGHS)I... I can't see... Ooh!
+Dialogue: 0,0:15:57.61,0:16:00.33,Default,,0,0,0,,No...aghh...
+Dialogue: 0,0:16:00.41,0:16:01.49,Default,,0,0,0,,Alright, Stormy!
+Dialogue: 0,0:16:01.57,0:16:03.77,Default,,0,0,0,,No more free shows\Nfor your witchy spies!
+Dialogue: 0,0:16:03.85,0:16:05.49,Default,,0,0,0,,Magic Winx!
+Dialogue: 0,0:16:05.57,0:16:08.33,Default,,0,0,0,,#WINX THEME
+Dialogue: 0,0:16:11.85,0:16:14.01,Default,,0,0,0,,I will blast you, little girl...
+Dialogue: 0,0:16:14.09,0:16:16.37,Default,,0,0,0,,- Musa, look out.\N- Don't worry, I've an idea!
+Dialogue: 0,0:16:16.45,0:16:18.29,Default,,0,0,0,,Ishatare Kashatare...
+Dialogue: 0,0:16:18.37,0:16:20.69,Default,,0,0,0,,Think you can overpower\Nmy control of the clouds
+Dialogue: 0,0:16:20.77,0:16:22.85,Default,,0,0,0,,with a ridiculous rain dance?
+Dialogue: 0,0:16:24.45,0:16:26.53,Default,,0,0,0,,STORMY LAUGHS
+Dialogue: 0,0:16:28.93,0:16:30.85,Default,,0,0,0,,Nice doggy! Now, go away!
+Dialogue: 0,0:16:33.53,0:16:35.49,Default,,0,0,0,,What a day! I need a shower!
+Dialogue: 0,0:16:35.57,0:16:37.25,Default,,0,0,0,,Zark, come here, boy!
+Dialogue: 0,0:16:37.33,0:16:38.73,Default,,0,0,0,,Have no fear!
+Dialogue: 0,0:16:38.81,0:16:40.93,Default,,0,0,0,,Justice has vanquished\Nthe evil Prince Sky!
+Dialogue: 0,0:16:41.01,0:16:44.13,Default,,0,0,0,,Hey, I'm not afraid of your justice!\NI'm rich!
+Dialogue: 0,0:16:44.21,0:16:45.81,Default,,0,0,0,,She's confusing me.
+Dialogue: 0,0:16:45.89,0:16:47.61,Default,,0,0,0,,I'll get her to calm down.
+Dialogue: 0,0:16:47.69,0:16:49.49,Default,,0,0,0,,Okay, but play nice!
+Dialogue: 0,0:16:49.57,0:16:51.21,Default,,0,0,0,,HE LAUGHS CRUELLY
+Dialogue: 0,0:16:51.29,0:16:53.13,Default,,0,0,0,,- Where are we?\N- Yoshinoya's prison.
+Dialogue: 0,0:16:53.21,0:16:54.41,Default,,0,0,0,,I've been here before.
+Dialogue: 0,0:16:54.49,0:16:56.93,Default,,0,0,0,,We were this close to finding\Nthe Patchamen's hideout!
+Dialogue: 0,0:16:57.01,0:16:58.37,Default,,0,0,0,,That's why they attacked us.
+Dialogue: 0,0:16:58.45,0:17:01.17,Default,,0,0,0,,We can't fight them man-to-man,\Nthey're just too strong.
+Dialogue: 0,0:17:01.25,0:17:02.77,Default,,0,0,0,,What I don't understand is...
+Dialogue: 0,0:17:02.85,0:17:05.41,Default,,0,0,0,,how can they believe in justice\N...and be kidnappers?
+Dialogue: 0,0:17:05.49,0:17:08.73,Default,,0,0,0,,That's right! You know,\Nyou've just given me a great idea!
+Dialogue: 0,0:17:08.81,0:17:10.65,Default,,0,0,0,,Can we help?
+Dialogue: 0,0:17:10.73,0:17:14.17,Default,,0,0,0,,Get the window open! There's only\Na few hours left until sunrise.
+Dialogue: 0,0:17:14.25,0:17:17.17,Default,,0,0,0,,Yeah, 'cause once the ransom\Nis paid, it's gonna be all over!
+Dialogue: 0,0:17:17.25,0:17:18.81,Default,,0,0,0,,What a fool!
+Dialogue: 0,0:17:18.89,0:17:20.89,Default,,0,0,0,,Grr. Bass boost!
+Dialogue: 0,0:17:20.97,0:17:25.13,Default,,0,0,0,,(CHANTING)\NIshatare Kashatare Ooan Sawakah!
+Dialogue: 0,0:17:25.21,0:17:28.73,Default,,0,0,0,,Ishatare Kashatare...
+Dialogue: 0,0:17:28.81,0:17:31.13,Default,,0,0,0,,She'll never get to the end\Nof that spell!
+Dialogue: 0,0:17:31.21,0:17:32.53,Default,,0,0,0,,STORMY CHUCKLES
+Dialogue: 0,0:17:32.61,0:17:33.85,Default,,0,0,0,,Escaping was easy.
+Dialogue: 0,0:17:33.93,0:17:35.89,Default,,0,0,0,,The hard part will be\Nto rescue Diaspro.
+Dialogue: 0,0:17:35.97,0:17:37.93,Default,,0,0,0,,Do we even know where she is?
+Dialogue: 0,0:17:38.01,0:17:39.69,Default,,0,0,0,,I think I've got her location.
+Dialogue: 0,0:17:39.77,0:17:42.73,Default,,0,0,0,,And it's smack in the middle\Nof Club Patchaman.
+Dialogue: 0,0:17:42.81,0:17:45.65,Default,,0,0,0,,You know, If only we had time\Nto go and get the demoleculizer,
+Dialogue: 0,0:17:45.73,0:17:48.25,Default,,0,0,0,,we could just teleport ourselves\Nand get in unnoticed.
+Dialogue: 0,0:17:48.33,0:17:50.45,Default,,0,0,0,,- I've got something even better.\N- A flower?
+Dialogue: 0,0:17:52.05,0:17:53.45,Default,,0,0,0,,Um... actually,
+Dialogue: 0,0:17:53.53,0:17:55.25,Default,,0,0,0,,the spell can't move anybody...
+Dialogue: 0,0:17:55.33,0:17:57.85,Default,,0,0,0,,but it'll make two people\Nswitch places.
+Dialogue: 0,0:17:57.93,0:17:59.41,Default,,0,0,0,,- What?\N- To bring Diaspro here,
+Dialogue: 0,0:17:59.49,0:18:01.69,Default,,0,0,0,,-we need to send someone there?!\N- You're kidding!
+Dialogue: 0,0:18:01.77,0:18:02.77,Default,,0,0,0,,- I'll go.\N- Wait.
+Dialogue: 0,0:18:02.85,0:18:05.77,Default,,0,0,0,,The people being swapped need to be\Nabout the same height and weight.
+Dialogue: 0,0:18:05.85,0:18:08.05,Default,,0,0,0,,- It's got to be me.\N- No. We'll find another way.
+Dialogue: 0,0:18:08.13,0:18:09.29,Default,,0,0,0,,It's super-dangerous!
+Dialogue: 0,0:18:09.37,0:18:11.13,Default,,0,0,0,,There's no time to try anything else.
+Dialogue: 0,0:18:11.21,0:18:13.69,Default,,0,0,0,,- But, you don't even like her!\N- That's true.
+Dialogue: 0,0:18:13.77,0:18:14.85,Default,,0,0,0,,But remember what you said
+Dialogue: 0,0:18:14.93,0:18:16.81,Default,,0,0,0,,in front of your parents\Nabout doing the right thing?
+Dialogue: 0,0:18:16.89,0:18:19.13,Default,,0,0,0,,Alright. To complete the spell,\Nwe need some light.
+Dialogue: 0,0:18:19.21,0:18:20.85,Default,,0,0,0,,Ah, great(!)
+Dialogue: 0,0:18:20.93,0:18:23.61,Default,,0,0,0,,The power of the sun\Nin the palm of my hand.
+Dialogue: 0,0:18:23.69,0:18:25.89,Default,,0,0,0,,STORMY LAUGHS
+Dialogue: 0,0:18:25.97,0:18:29.49,Default,,0,0,0,,That's it, girl! Light up my life!\NSing for me!
+Dialogue: 0,0:18:29.57,0:18:32.25,Default,,0,0,0,,Keep going, maybe you'll manage\Nto lull me to sleep.
+Dialogue: 0,0:18:32.33,0:18:35.21,Default,,0,0,0,,Hey! She used the rain dance\Nto soothe my storm!
+Dialogue: 0,0:18:36.77,0:18:39.05,Default,,0,0,0,,Um, you're kind of mean for a hero.
+Dialogue: 0,0:18:39.13,0:18:40.73,Default,,0,0,0,,Yeah, troubled childhood.
+Dialogue: 0,0:18:40.81,0:18:42.45,Default,,0,0,0,,Been in therapy since I was four!
+Dialogue: 0,0:18:42.53,0:18:45.13,Default,,0,0,0,,Ugh! You won't put that gross thing\Non my head, right?
+Dialogue: 0,0:18:45.21,0:18:47.01,Default,,0,0,0,,LAUGHS EVILLY THEN SCREAMS
+Dialogue: 0,0:18:47.09,0:18:49.17,Default,,0,0,0,,Yes! It worked! Ha!\NYou're in trouble!
+Dialogue: 0,0:18:49.25,0:18:52.29,Default,,0,0,0,,How will we know when it's time\Nto step in and help Bloom?
+Dialogue: 0,0:18:53.81,0:18:56.29,Default,,0,0,0,,SCREAMS AND GRUNTS
+Dialogue: 0,0:18:56.37,0:18:58.17,Default,,0,0,0,,Right. Never mind!
+Dialogue: 0,0:18:58.25,0:19:00.05,Default,,0,0,0,,So, your sure\Nthis plan's gonna work?
+Dialogue: 0,0:19:00.13,0:19:02.93,Default,,0,0,0,,We just got to hold them off\Nuntil Zing gets back.
+Dialogue: 0,0:19:03.01,0:19:05.85,Default,,0,0,0,,It's so not fair!\NBloom's the one who rescued me!
+Dialogue: 0,0:19:05.93,0:19:07.33,Default,,0,0,0,,- Yes!\N- Oh! I hate her!
+Dialogue: 0,0:19:07.41,0:19:09.57,Default,,0,0,0,,- Why does Sky have to like her!\N- Well actu...
+Dialogue: 0,0:19:09.65,0:19:11.81,Default,,0,0,0,,I've spent my whole life\Nstudying posture,
+Dialogue: 0,0:19:11.89,0:19:14.05,Default,,0,0,0,,etiquette, court protocol,\Neverything!
+Dialogue: 0,0:19:14.13,0:19:16.33,Default,,0,0,0,,- We understand.\N- And after all that work,
+Dialogue: 0,0:19:16.41,0:19:19.41,Default,,0,0,0,,I'm supposed to marry a Prince!\NThat's the whole point!
+Dialogue: 0,0:19:19.49,0:19:22.49,Default,,0,0,0,,Hey, there are plenty of Princes\Nin the magic dimension.
+Dialogue: 0,0:19:24.37,0:19:25.97,Default,,0,0,0,,It's gotta be here somewhere!
+Dialogue: 0,0:19:26.05,0:19:28.25,Default,,0,0,0,,Argh, my magic!
+Dialogue: 0,0:19:28.33,0:19:31.09,Default,,0,0,0,,You're defenceless! Power chord!
+Dialogue: 0,0:19:32.61,0:19:34.45,Default,,0,0,0,,STORMY YELLS
+Dialogue: 0,0:19:34.53,0:19:37.41,Default,,0,0,0,,How dare you try\Nsuch a cheap trick, you fool!
+Dialogue: 0,0:19:37.49,0:19:40.13,Default,,0,0,0,,I'll break your spell\Nonce and for all!
+Dialogue: 0,0:19:43.09,0:19:44.89,Default,,0,0,0,,You'll pay for this Musa!
+Dialogue: 0,0:19:49.01,0:19:50.45,Default,,0,0,0,,Bravo!
+Dialogue: 0,0:19:50.53,0:19:52.73,Default,,0,0,0,,Musa, I'm very impressed!
+Dialogue: 0,0:19:52.81,0:19:56.17,Default,,0,0,0,,What now?\NThey've got us cornered!
+Dialogue: 0,0:19:56.25,0:19:59.97,Default,,0,0,0,,Team! The time has come for us\Nto seal their fate once and for all!
+Dialogue: 0,0:20:00.05,0:20:02.93,Default,,0,0,0,,- Everyone ready? Huh?\N- Wait!
+Dialogue: 0,0:20:03.01,0:20:04.97,Default,,0,0,0,,- Zing! Yeah!\N- In the nick of time!
+Dialogue: 0,0:20:05.05,0:20:06.61,Default,,0,0,0,,Here!
+Dialogue: 0,0:20:07.73,0:20:09.33,Default,,0,0,0,,What is this? Secrets?
+Dialogue: 0,0:20:09.41,0:20:11.09,Default,,0,0,0,,Go right ahead, Ben. Read it.
+Dialogue: 0,0:20:11.17,0:20:14.29,Default,,0,0,0,,It's a ransom note.\NYou'll recognize Yoshinoya's seal.
+Dialogue: 0,0:20:14.37,0:20:16.69,Default,,0,0,0,,You guys are kidnappers! Ha!
+Dialogue: 0,0:20:17.85,0:20:19.37,Default,,0,0,0,,BEN GROWLS ANGRILY
+Dialogue: 0,0:20:20.49,0:20:22.89,Default,,0,0,0,,- What's wrong Lockette?\N- Th- th- they're coming!
+Dialogue: 0,0:20:22.97,0:20:25.73,Default,,0,0,0,,- Th- they're right outside!\N- There must be some mistake.
+Dialogue: 0,0:20:25.81,0:20:28.09,Default,,0,0,0,,That's right!\NWe all know Bloom wouldn't lose.
+Dialogue: 0,0:20:28.17,0:20:30.25,Default,,0,0,0,,FLORA GASPS
+Dialogue: 0,0:20:31.37,0:20:33.61,Default,,0,0,0,,- No!\N- It's okay!
+Dialogue: 0,0:20:33.69,0:20:35.65,Default,,0,0,0,,We're all on the same side, now.
+Dialogue: 0,0:20:35.73,0:20:38.85,Default,,0,0,0,,The side of justice!
+Dialogue: 0,0:20:38.93,0:20:42.89,Default,,0,0,0,,Here to save the lovely Diaspro\Nfrom the claws of...
+Dialogue: 0,0:20:42.97,0:20:45.29,Default,,0,0,0,,the evil Lord Yoshinoya!
+Dialogue: 0,0:20:45.37,0:20:47.61,Default,,0,0,0,,RELIEVED SIGHS
+Dialogue: 0,0:20:47.69,0:20:51.33,Default,,0,0,0,,What Bloom did was very brave...\Nworthy of a Princess.
+Dialogue: 0,0:20:51.41,0:20:54.29,Default,,0,0,0,,Thank you, sir.\NUh I, I mean, y- your Majesty.
+Dialogue: 0,0:20:54.37,0:20:56.97,Default,,0,0,0,,But these Patchamen\Nare just too dangerous.
+Dialogue: 0,0:20:57.05,0:20:59.45,Default,,0,0,0,,They cannot be allowed\Nto stay on Planet Eraklyon.
+Dialogue: 0,0:20:59.53,0:21:01.53,Default,,0,0,0,,What if they were tricked\Nby someone else
+Dialogue: 0,0:21:01.61,0:21:03.17,Default,,0,0,0,,into attacking us once again?
+Dialogue: 0,0:21:03.25,0:21:04.89,Default,,0,0,0,,If I may, your Majesty.
+Dialogue: 0,0:21:04.97,0:21:07.01,Default,,0,0,0,,I think I know\Nhow to get them to leave.
+Dialogue: 0,0:21:07.09,0:21:10.81,Default,,0,0,0,,I am filled with righteous ire\Nover Yoshinoya's trickery!
+Dialogue: 0,0:21:10.89,0:21:12.57,Default,,0,0,0,,It's unforgivable!
+Dialogue: 0,0:21:12.65,0:21:14.45,Default,,0,0,0,,So Sky wasn't the bad guy.
+Dialogue: 0,0:21:14.53,0:21:16.21,Default,,0,0,0,,I don't get it. Who's evil now?
+Dialogue: 0,0:21:16.29,0:21:18.33,Default,,0,0,0,,At least,\Nwe know for sure the King's evil.
+Dialogue: 0,0:21:18.41,0:21:19.69,Default,,0,0,0,,Wait a minute! No he's not!
+Dialogue: 0,0:21:19.77,0:21:22.25,Default,,0,0,0,,Maybe Yoshinoya and the King\Nwere working together!
+Dialogue: 0,0:21:22.33,0:21:25.01,Default,,0,0,0,,That means Diaspro and the Queen\Nare the real villains.
+Dialogue: 0,0:21:25.09,0:21:27.69,Default,,0,0,0,,You think they'll force Yoshinoya\Nto marry Diaspro?
+Dialogue: 0,0:21:27.77,0:21:29.53,Default,,0,0,0,,I'm getting confused again!
+Dialogue: 0,0:21:29.61,0:21:31.65,Default,,0,0,0,,So, Sky! Have you heard\Nabout the troubles?
+Dialogue: 0,0:21:31.73,0:21:34.37,Default,,0,0,0,,Oh yes! The terrible troubles!
+Dialogue: 0,0:21:34.45,0:21:37.81,Default,,0,0,0,,Planet Earth has been invaded\Nby really bad guys.
+Dialogue: 0,0:21:37.89,0:21:39.93,Default,,0,0,0,,People of Earth are in danger.
+Dialogue: 0,0:21:40.01,0:21:42.29,Default,,0,0,0,,- Let's go, Patchamen!\N- PATCHAMEN: Yay!
+Dialogue: 0,0:21:42.37,0:21:44.49,Default,,0,0,0,,See! Piece of cake!
+Dialogue: 0,0:21:44.57,0:21:46.45,Default,,0,0,0,,But Bloom, Earth is your planet,
+Dialogue: 0,0:21:46.53,0:21:48.69,Default,,0,0,0,,aren't you worried\Nabout sending them there?
+Dialogue: 0,0:21:48.77,0:21:50.29,Default,,0,0,0,,Oh! Well, I didn't think of that!
+Dialogue: 0,0:21:50.37,0:21:51.89,Default,,0,0,0,,Anyway, they are heroes, right?
+Dialogue: 0,0:21:51.97,0:21:53.97,Default,,0,0,0,,I just hope\Nthey don't get to carried away.
+Dialogue: 0,0:21:54.05,0:21:56.13,Default,,0,0,0,,So, Sky. How did things go\Nwith your father?
+Dialogue: 0,0:21:56.21,0:22:00.05,Default,,0,0,0,,Let's just say that Bloom is turning\Nout to be quite the Princess...
+Dialogue: 0,0:22:03.97,0:22:06.57,Default,,0,0,0,,In our next episode of Winx Club:
+Dialogue: 0,0:22:06.65,0:22:09.57,Default,,0,0,0,,Musa puts on a show at Red Fountain,
+Dialogue: 0,0:22:09.65,0:22:12.61,Default,,0,0,0,,she is hoping\Nto impress her strict father
+Dialogue: 0,0:22:12.69,0:22:16.93,Default,,0,0,0,,and to become a top artist\Njust like her mother was;
+Dialogue: 0,0:22:17.01,0:22:19.73,Default,,0,0,0,,but then Stormy\Nbreaks into the theatre
+Dialogue: 0,0:22:19.81,0:22:21.57,Default,,0,0,0,,bent on revenge.
